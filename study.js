@@ -116,7 +116,7 @@ function todayPanel(){
        <div><div class="eyebrow">${l===resume?'In progress':'New lesson'} · ${l.minutes} min</div>
        <h2>${l.title}</h2><p>${trackName(l)} · ${levelOf(l)}</p></div>
        <a class="btn ${firstCard||l!==current?'secondary':''}" href="#lesson/${l.id}">${l===resume?'Resume lesson':'Start lesson'}</a></div>`).join('')}
-      <div class="day-foot">
+      ${labBanner()}<div class="day-foot">
        <p>${reviews.remaining ? 'More due reviews will carry over to tomorrow.' : !firstCard && Number.isFinite(reviews.next) ? 'Next review · '+dateLabel(reviews.next) : !reviewGroup ? 'Your first review will appear the day after you finish a lesson.' : 'Missed questions come first.'}</p>
        ${!left && done()<lessons.length?'<a class="source-link" href="#learn">Study ahead</a>':''}
       </div>
@@ -125,6 +125,7 @@ function todayPanel(){
        <select id="focus">${[{id:'mixed',name:'All paths'},...tracks].map(t=>`<option value="${t.id}" ${state.study.focus===t.id?'selected':''}>${t.name}</option>`).join('')}</select>
        <p>Finish a lesson each day at your own pace. Unfinished work carries forward. All paths favors subjects with fewer completed lessons. A chosen path takes priority until you finish it.</p>
        <p>Your <a href="#progress" class="source-link">weekly goal</a> is ${state.goal} lessons. Daily lessons are optional beyond that goal. Goals of eight or nine add a second lesson on Monday or on Monday and Tuesday.</p>
+       <p>Optional labs give you three decisions based on simulated evidence. Missed decisions return the next day. Labs count separately from lessons and reviews.</p>
        <p>Review up to four questions a day across all paths. A correct answer extends the gap from one day to 3, 7, 14 and then 30 days. A miss brings the question back tomorrow. The plan resets at local midnight.</p>
       </details>
     </div>
