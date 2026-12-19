@@ -16,3 +16,32 @@ fieldset{min-width:0}
 legend{max-width:100%}
 .card .meta,.hero .meta{flex-wrap:wrap;gap:6px}
 @media(max-width:750px){.panel h2 small{display:block;margin:6px 0}.lesson-row div:nth-child(2){min-width:65%}.filters a{padding:10px 12px}.stat{padding:11px}.stat strong{white-space:nowrap;font-size:22px}.actions .btn{width:100%;text-align:center}.reading .panel{padding:17px}textarea{font-size:16px}.section-head{flex-wrap:wrap}}
+
+.daily{border:1px solid #d1e1d8;background:#fff;border-radius:20px;overflow:hidden;margin-bottom:24px}
+.day-head{display:flex;justify-content:space-between;gap:18px;align-items:center;padding:26px 30px;background:radial-gradient(ellipse at right top,#e6f8ce,transparent 55%),#dceccf;color:#173d32}
+.day-head .eyebrow,.day-item .eyebrow,#recall-result .eyebrow{font-size:12px;text-transform:uppercase;letter-spacing:1.35px;color:#416653}
+.day-head h1{margin:8px 0;font-size:clamp(27px,3vw,37px)}
+.day-head p,.day-item p,.day-foot p{margin:0;color:#47645e}
+.day-ring{width:92px;aspect-ratio:1;flex-shrink:0;border-radius:50%;background:conic-gradient(#247559 var(--filled),#c1d8af 0);display:grid;place-items:center}
+.day-ring span{background:#edf8e3;border-radius:50%;width:84%;height:84%;display:flex;flex-direction:column;align-items:center;justify-content:center;font-size:13px}
+.day-ring b{font-size:20px}
+.day-body{padding:0 30px}
+.day-item{display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:18px;padding:24px 0;border-bottom:1px solid #e0eae4}
+.day-item h2{font-size:21px;margin:6px 0;overflow-wrap:anywhere}
+.day-item p,.day-foot p,.day-options p{font-size:15px}
+.step-icon{width:44px;height:44px;display:grid;place-items:center;border-radius:13px;background:#e5f3d9;color:#21513b;font-size:25px}
+.step-icon.recall{background:#e4f1f8;color:#225877}
+.day-foot{padding:15px 0;display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.day-foot .source-link,.day-options .source-link{display:inline;margin:0}
+.day-options{margin:0 0 18px;padding:0;border:0;background:white}
+.day-options summary{font-size:14px;color:#285c47;padding:6px 0}
+.day-options select{appearance:auto}
+#recall fieldset{margin-top:0}
+#recall legend{font-size:19px}
+@media(max-width:750px){
+.day-head{padding:20px 17px;gap:12px}.day-head h1{letter-spacing:-.9px}.day-head p{font-size:14px}
+.day-ring{width:70px}.day-ring b{font-size:16px}.day-body{padding:0 17px}
+.day-item{grid-template-columns:auto minmax(0,1fr);gap:12px;padding:18px 0}
+.day-item .btn{grid-column:1/-1;text-align:center}.day-item h2{font-size:19px}.step-icon{width:34px;height:34px}
+.day-item .eyebrow{font-size:12px;letter-spacing:.8px}.day-item p,.day-foot p{font-size:14px}
+}
