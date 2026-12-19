@@ -1,0 +1,26 @@
+aside {overflow-y:auto}
+@media(min-width:751px){.cards{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.coding-intro {display:flex;align-items:center;gap:24px;border-left:5px solid #168272}
+.coding-intro .btn {flex-shrink:0}
+.coding-intro h2,.code-exercise h2 {margin:10px 0}
+.coding-intro p {margin-bottom:0}
+.code-exercise {border-block:1px solid #dbe7e7;padding:24px 0;margin:22px 0}
+.code-exercise .code-help,#code-results {font-size:14px;color:#456264;line-height:1.6}
+.code-frame,.code-exercise pre {padding:15px;background:#14272c;color:#a5f4ce;border-radius:12px;overflow-wrap:anywhere;white-space:pre-wrap;font:15px/1.6 ui-monospace,Consolas,monospace}
+.code-frame {white-space:normal}
+#code-source {display:block;margin:8px 0;background:#1d363d;border:1px solid #4e757a;padding:12px 10px;color:#f5fffa;caret-color:#93fac6;font:16px/1.55 ui-monospace,Consolas,monospace;tab-size:2}
+#code-source:focus {outline:2px solid #a5f4ce}
+.code-controls {display:flex;gap:10px;margin:14px 0;flex-wrap:wrap}
+.code-controls .btn {margin:0;min-height:44px}
+#run-code:disabled {opacity:.65}
+.code-exercise details {margin:12px 0 0}
+.code-exercise summary {cursor:pointer;font-weight:650;padding:8px 0}
+.code-test {padding:5px 12px 8px;border-radius:8px;background:#e8f7ef;color:#155b42;overflow-wrap:anywhere}
+.code-test.fail {background:#fff1e7;color:#893712}
+.code-test code {white-space:pre-wrap;overflow-wrap:anywhere}
+@media(max-width:750px){
+  .coding-intro{display:block}
+  .coding-intro .btn{margin-top:18px}
+  .code-frame{padding:12px 9px;margin-inline:-6px}
+  .code-controls .btn{padding:10px 12px;flex:auto}
+}
